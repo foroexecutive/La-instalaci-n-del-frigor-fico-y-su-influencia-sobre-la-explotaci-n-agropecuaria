@@ -1,1 +1,2 @@
-# La-instalaci-n-del-frigor-fico-y-su-influencia-sobre-la-explotaci-n-agropecuaria
+# La-instalación-del-frigorífico-y-su-influencia-sobre-la-explotación-agropecuaria
+El período que media entre 1860 y 1880 había marcado en la economía europea el punto culminante de la libre competencia; la aparición de los monopolios no asume entonces sino un carácter esporádico. La crisis de 1873 y su liquidación inician un período de vasto desarrollo de los cárteles, pero éstos no se desenvuelven aún, sino excepcionalmente; carecen de solidez; representan todavía un fenómeno pasajero. Su aparición hasta asumir el carácter de base de toda la vida económica ocurre recién a principios del siglo xx y como una consecuencia de la acentuada prosperidad de fines del xix.
